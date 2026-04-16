@@ -6,11 +6,12 @@ third_party {
     type: HOMEPAGE
     value: "https://github.com/googleapis/google-cloud-java"
   }
-  url {
-    type: GIT
+  identifier {
+    type: "Git"
     value: "https://github.com/googleapis/google-cloud-java.git"
+    version: "a69d5d52d471f63543160a4766de17c9226587c9"
+    closest_version: "v1.11.0"
   }
-  version: "v1.11.0"
   last_upgrade_date: { year: 2024 month: 4 day: 8 }
   license_type: NOTICE
 }
